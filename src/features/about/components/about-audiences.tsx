@@ -63,7 +63,9 @@ export function AboutAudiences() {
             title={
               <>
                 Different starting points.{" "}
-                <span className="text-brand-600">The same shared standard.</span>
+                <span className="text-brand-600">
+                  The same shared standard.
+                </span>
               </>
             }
             description="A marketplace only works when both sides can see what the other sees. Nexora is designed for that shared view."
@@ -127,14 +129,14 @@ export function AboutAudiences() {
                             audience.accent,
                           )}
                         >
-                          <Check className="h-3 w-3 " />
+                          <Check className="h-3 w-3" />
                         </span>
                         <span>{point}</span>
                       </li>
                     ))}
                   </ul>
 
-                  <div className="relative mt-8 pt-2 ">
+                  <div className="relative mt-8 pt-2">
                     <Link
                       href={audience.href}
                       className={cn(

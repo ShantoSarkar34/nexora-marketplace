@@ -1,5 +1,6 @@
 "use client";
 
+import { AboutAudiences } from "./components/about-audiences";
 import { AboutHero } from "./components/about-hero";
 import { AboutLifecycle } from "./components/about-lifecycle";
 import { AboutPrinciples } from "./components/about-principles";
@@ -12,6 +13,7 @@ export function AboutPage() {
       <AboutStory />
       <AboutPrinciples />
       <AboutLifecycle />
+      <AboutAudiences />
     </div>
   );
 }
