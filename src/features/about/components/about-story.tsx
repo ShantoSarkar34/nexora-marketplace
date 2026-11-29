@@ -108,7 +108,7 @@ export function AboutStory() {
                 &ldquo;A good marketplace should make the next step easier to
                 see.&rdquo;
               </p>
-              <p className="text-text-tertiary mt-2 text-[10px] font-semibold tracking-[0.16em] uppercase">
+              <p className="text-text-secondary mt-2 text-[10px] font-semibold tracking-[0.16em] uppercase">
                 The Nexora point of view
               </p>
             </div>
@@ -135,7 +135,7 @@ export function AboutStory() {
               </div>
 
               <div className="border-border bg-surface-muted/60 relative mt-4 rounded-2xl border p-5">
-                <p className="text-text-tertiary text-[10px] font-semibold tracking-[0.16em] uppercase">
+                <p className="text-text-secondary text-[10px] font-semibold tracking-[0.16em] uppercase">
                   The shared thread
                 </p>
 

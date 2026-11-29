@@ -139,7 +139,7 @@ export function AboutLifecycle() {
               </div>
             </div>
 
-            <p className="text-text-tertiary max-w-xs text-xs leading-5 sm:text-right">
+            <p className="text-text-secondary max-w-xs text-xs leading-5 sm:text-right">
               A visible lifecycle turns a one-off transaction into a
               relationship built on proof.
             </p>

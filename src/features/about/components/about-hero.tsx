@@ -180,7 +180,7 @@ export function AboutHero() {
                           <p className="text-text-primary text-sm font-semibold">
                             {title}
                           </p>
-                          <span className="text-text-tertiary text-[10px] font-semibold tracking-widest">
+                          <span className="text-text-secondary text-[10px] font-semibold tracking-widest">
                             {step}
                           </span>
                         </div>
@@ -195,7 +195,7 @@ export function AboutHero() {
 
               <div className="bg-brand-solid relative mt-4 flex items-center justify-between gap-3 overflow-hidden rounded-2xl px-4 py-3.5 text-white">
                 <div>
-                  <p className="text-[10px] font-semibold tracking-[0.16em] text-white/70 uppercase">
+                  <p className="text-[10px] font-semibold tracking-[0.16em] text-white uppercase">
                     The standard
                   </p>
                   <p className="mt-1 text-sm font-semibold">

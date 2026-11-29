@@ -32,9 +32,9 @@ export function Footer() {
 
           {Object.entries(footerLinks).map(([section, links]) => (
             <div key={section}>
-              <h4 className="text-sm font-semibold text-text-primary">
+              <h3 className="text-sm font-semibold text-text-primary">
                 {section}
-              </h4>
+              </h3>
               <ul className="mt-3 space-y-2">
                 {links.map((link) => (
                   <li key={link.href}>
